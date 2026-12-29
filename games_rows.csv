@@ -1,0 +1,25 @@
+game_id,release_date,title,price,developer_id,genre_id
+60,2022-02-17,Forsaken,59.99,20,120
+61,2022-06-24,The Fallen,49.99,21,120
+62,2022-10-11,The Glass Orchard,24.99,17,120
+63,2022-12-08,Road Rage and Regret,59.99,20,121
+64,2023-01-19,Neon Drift,49.99,21,121
+65,2023-04-06,Redline Rush,39.99,22,121
+66,2023-07-21,Iron Division,59.99,22,122
+67,2023-09-14,Frontline,49.99,20,122
+68,2023-11-03,Battleline,39.99,21,122
+69,2024-01-26,Wrath of Gods,69.99,20,123
+70,2024-03-15,Shadow of the Wild,69.99,21,123
+71,2024-05-09,A Lost Memory,59.99,22,123
+72,2024-07-18,Pixilaid,19.99,26,124
+73,2024-09-27,Capitalism and Cabbages,14.99,26,124
+74,2024-11-12,BrineWord,24.99,26,124
+75,2025-01-16,Nobody Read the Instructions,14.99,17,125
+76,2025-03-28,Friendship Disconnected,9.99,18,125
+77,2025-05-22,Out of Control,19.99,17,125
+78,2025-07-11,Echo,39.99,23,126
+79,2025-09-19,Until the End,49.99,24,126
+80,2025-11-06,Darkwood,29.99,25,126
+81,2026-01-23,Goblins Inc,19.99,18,127
+82,2026-03-12,Midnight Circuit,24.99,17,127
+83,2026-05-29,A Wrinkle in Time,14.99,18,127

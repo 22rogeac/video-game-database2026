@@ -1,0 +1,61 @@
+review_id,date,review_text,rating,player_id,game_id
+2000,2026-07-05,Relaxing gameplay and charming visuals make this a great escape.,5,180,72
+2001,2026-08-20,"The concept is clever, but progression becomes repetitive.",4,180,73
+2002,2026-07-10,Playing with friends leads to hilarious moments.,5,182,75
+2003,2026-07-25,"The ideas are fun, but the instructions are confusing.",3,182,76
+2004,2026-08-09,"Chaotic and unpredictable, especially with a full group.",5,182,77
+2005,2026-08-28,"The resource management is satisfying, though the interface is cluttered.",4,182,81
+2006,2026-07-12,A cozy game with satisfying progression and plenty to explore.,5,183,72
+2007,2026-08-22,"Managing the farm is fun, but some tasks feel repetitive.",4,183,73
+2008,2026-09-27,The crafting system has potential but takes time to understand.,3,183,74
+2009,2026-07-13,Fast races and responsive controls make this a blast.,5,184,63
+2010,2026-07-30,The boss fights are challenging in the best way.,5,184,69
+2011,2026-08-12,"The tracks look great, but the difficulty spikes too quickly.",3,184,64
+2012,2026-08-26,"Exploration is rewarding, and the story kept me interested.",5,184,70
+2013,2026-09-14,"A fun racer, although the soundtrack gets repetitive.",4,184,65
+2014,2026-07-15,"The crafting options are interesting, but the menus need work.",3,185,74
+2015,2026-08-05,A charming game with surprisingly strategic choices.,5,185,73
+2016,2026-09-01,The strategy is engaging once you understand the systems.,4,185,81
+2017,2026-09-25,"Interesting mechanics, but the tutorial explains too little.",3,185,82
+2018,2026-07-17,"The world feels huge, and exploring it is rewarding.",5,186,60
+2019,2026-09-18,"The action is exciting, but some side quests drag.",3,186,69
+2020,2026-07-18,A clever strategy game that rewards careful planning.,5,187,81
+2021,2026-08-03,The challenge is satisfying once you learn the mechanics.,4,187,82
+2022,2026-08-20,"The rules are easy to learn, but later levels are demanding.",4,187,83
+2023,2026-09-11,The sound design makes every encounter feel dangerous.,5,187,78
+2024,2026-07-19,The story started strong but became predictable near the end.,3,188,61
+2025,2026-08-24,"Great atmosphere, though the inventory system needs improvement.",4,188,60
+2026,2026-09-29,"I enjoy building things, but progress can feel slow.",4,188,73
+2027,2026-07-20,Cute visuals and satisfying progression make this a favorite.,5,189,72
+2028,2026-08-04,Easy to pick up and great for game night.,4,189,75
+2029,2026-08-19,"The crafting is fun, but some recipes are poorly explained.",3,189,74
+2030,2026-09-03,"A funny multiplayer game, although rounds can feel repetitive.",3,189,76
+2031,2026-09-22,A charming game with satisfying upgrades and lots of personality.,5,189,73
+2032,2026-10-14,A great party game with plenty of silly surprises.,5,189,77
+2033,2026-07-21,"The missions are exciting, but there are too few maps.",4,190,66
+2034,2026-08-10,The campaign was entertaining but much too short.,3,190,67
+2035,2026-09-08,Excellent boss encounters and satisfying combat.,5,190,69
+2036,2026-10-15,"The aiming feels inconsistent, and matches can be unbalanced.",2,190,68
+2037,2026-07-22,Memorable characters and an immersive world.,5,191,60
+2038,2026-10-02,"The puzzles are clever, but the story lacks depth.",3,191,62
+2039,2026-07-23,A compelling adventure with plenty of interesting discoveries.,5,192,60
+2040,2026-08-06,"The controls feel clunky, and the ending disappointed me.",2,192,61
+2041,2026-08-25,A small but memorable adventure with clever puzzles.,4,192,62
+2042,2026-09-13,"The choices matter, but later levels become overwhelming.",3,192,81
+2043,2026-07-24,"The atmosphere is excellent, and the tension builds naturally.",5,193,78
+2044,2026-09-05,A genuinely unsettling experience with an engaging story.,5,193,79
+2045,2026-10-17,"The game is creepy, but some puzzles are too obscure.",3,193,80
+2046,2026-07-25,"A great party game, though it gets chaotic quickly.",4,194,75
+2047,2026-08-07,"The concept is fun, but the controls need polish.",3,194,76
+2048,2026-08-22,I love building my little business and unlocking upgrades.,5,194,73
+2049,2026-09-06,"Funny and unpredictable, but the rounds get repetitive.",3,194,77
+2050,2026-07-26,"The steering feels frustrating, especially at high speeds.",2,195,63
+2051,2026-08-16,I keep coming back to improve my times.,5,195,64
+2052,2026-09-15,"Good races, but the soundtrack gets old quickly.",3,195,65
+2053,2026-10-19,"The multiplayer is enjoyable, but matchmaking needs work.",4,195,66
+2054,2026-07-27,The campaign has exciting encounters and satisfying weapons.,4,196,66
+2055,2026-09-26,"The gameplay is fun, but matches can feel unbalanced.",3,196,68
+2056,2026-07-28,An excellent adventure with impressive environments.,5,197,69
+2057,2026-08-17,"Exploration is rewarding, though navigation can be confusing.",4,197,70
+2058,2026-09-07,"The world is interesting, but some quests feel repetitive.",3,197,60
+2059,2026-09-28,A moving story with memorable scenes and satisfying exploration.,5,197,71
